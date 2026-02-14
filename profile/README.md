@@ -54,7 +54,7 @@ GitHub Action for automated contribution syncing in your workflows.
 
 **Use Case:** Set it and forget it - automatic daily syncs to your GitFusion profile
 
-### [gh-action-example](https://github.com/gitfusion-dev/gh-action-example)
+### [gitfusion-action-template](https://github.com/gitfusion-dev/gitfusion-action-template)
 
 Ready-to-fork example repository with complete setup guide for the GitHub Action.
 
